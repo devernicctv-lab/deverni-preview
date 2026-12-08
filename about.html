@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>About Deverni — proposed</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F1EFEA;color:#1C1C1A;font-family:Inter,system-ui,sans-serif}
+a{color:#2154A3}a:hover{color:#1A4489}
+.c{max-width:1200px;margin:0 auto;padding:0 24px}
+.lbl{font:600 12px/1.4 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7D5F27;margin:0}
+.h{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;color:#1C1C1A;margin:0;letter-spacing:-.01em}
+.rule{display:block;width:96px;height:2px;background:#B08D4A}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:4px;font:600 16px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;white-space:nowrap;box-sizing:border-box}
+.b1{background:#1572B9;color:#fff}.b1:hover{background:#2154A3;color:#fff}
+.b2{color:#1C1C1A;border-color:#1C1C1A}.b2:hover{background:#1C1C1A;color:#fff}
+.b3{color:#fff;border-color:#fff}.b3:hover{background:#fff;color:#1C1C1A}
+.nav a{color:#1C1C1A;text-decoration:none;font-weight:500;font-size:15px}
+.dd{position:relative}
+.ddm{display:none;position:absolute;top:100%;left:-20px;z-index:20;padding-top:14px}
+.ddm-in{width:320px;background:#fff;border:1px solid #DAD5CB;border-radius:4px;box-shadow:0 12px 32px rgba(28,28,26,.12);padding:10px}
+.dd:hover .ddm,.dd:focus-within .ddm{display:block}
+.ddm a{display:block;padding:10px 12px;border-radius:4px}
+.ddm a:hover,.ddm a:focus{background:#F1EFEA}
+.ddm .core strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:21px}
+.ddm .core span{display:block;font-size:13px;color:#4D4A44;font-weight:400;margin-top:2px}
+.ddm .sub{font-size:14px;padding:8px 12px}
+.ddm hr{border:0;border-top:1px solid #DAD5CB;margin:8px 4px}
+.sec{padding:104px 0}
+.dark{background:#23231F;color:#EDEAE3}
+.dark .h{color:#fff}.dark .lbl{color:#C9A45C}
+.m{color:#4D4A44}.dark .m{color:#B9B4A9}
+.lead{font-size:19px;line-height:1.6}
+.stat{padding:28px 24px;border-left:1px solid #DAD5CB}
+.stat:first-child{border-left:0}
+.li{padding:14px 0;border-top:1px solid #DAD5CB;font-size:16px}
+.val{padding:24px 0;border-top:1px solid #DAD5CB}
+.wy{padding:26px 0;border-top:1px solid #3C3B35}
+.person{background:#FAF9F6;border:1px solid #DAD5CB;border-radius:4px;overflow:hidden}
+figure{margin:0}
+figcaption{font-size:14px;color:#4D4A44;margin-top:10px}
+.foot a{color:#B9B4A9;text-decoration:none;font-size:15px;line-height:2}
+.foot a:hover{color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1572B9;outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:-9999px;top:12px;z-index:50;background:#23231F;color:#fff !important;padding:12px 18px;border-radius:4px;font:600 15px Inter,sans-serif;text-decoration:none}
+.skip:focus{left:16px}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid #1C1C1A;border-radius:4px;font:600 15px Inter,sans-serif;color:#1C1C1A;background:#fff}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav[open] summary{background:#1C1C1A;color:#fff}
+.mnav-p{position:absolute;right:0;top:calc(100% + 10px);width:min(300px,88vw);background:#fff;border:1px solid #DAD5CB;border-radius:4px;box-shadow:0 12px 32px rgba(28,28,26,.14);padding:8px;display:flex;flex-direction:column;z-index:30}
+.mnav-p a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:4px;color:#1C1C1A;text-decoration:none;font:500 16px Inter,sans-serif}
+.mnav-p a:hover{background:#F1EFEA}
+.mnav-p .lbl{padding:10px 12px 4px}
+.mnav-p .mbtn{justify-content:center;margin-top:8px;font-weight:600}
+.mnav-p .mbtn.b1{color:#fff}
+.mnav-p .mbtn.b2{border:1.5px solid #1C1C1A;color:#1C1C1A}
+@media (max-width:900px){
+header .nav{display:none !important}
+header a[href^="tel"]:not(.mbtn){display:none !important}
+.mnav{display:block}
+}
+@media (max-width:600px){
+header .btn:not(.mbtn){display:none}
+header img{height:42px !important;max-width:52vw !important;object-fit:contain;object-position:left center} header .c{flex-wrap:nowrap !important;min-height:68px !important}
+.sec{padding:64px 0 !important}
+.lead{font-size:17px !important}
+.li[style*="grid-template-columns"]{grid-template-columns:1fr !important;gap:4px !important}
+.step{grid-template-columns:44px minmax(0,1fr) !important}
+.step > :nth-child(3){grid-column:2}
+.stat{border-left:0 !important;border-top:1px solid #DAD5CB;padding:20px 4px !important}
+.stat:first-child{border-top:0}
+.stat .h{font-size:40px !important}
+}
+/* tablet: keep auto-fit grids in full rows */
+@media (min-width:561px) and (max-width:1100px){
+[style*="repeat(auto-fit"]:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+[style*="repeat(auto-fit"]:has(> :nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+[style*="repeat(auto-fit"]:has(> :nth-child(5):last-child){grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+[style*="repeat(auto-fit"]:has(> :nth-child(5):last-child)>:first-child{grid-column:1/-1}
+}.person{display:flex;flex-direction:column}.person>img{flex:1 1 auto;min-height:0}.mem-panel{flex:1 1 auto;margin-top:28px;display:flex;flex-direction:column;justify-content:center;border-top:1px solid #DAD5CB;border-bottom:1px solid #DAD5CB;padding:18px 0}
+@media (max-width:600px){.mem-logos{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px !important;justify-items:center}.mem-logos img{max-width:100%;height:auto !important;max-height:44px}}
+@media (max-width:600px){.mbar{display:flex !important}body{padding-bottom:76px}}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #DAD5CB;box-shadow:0 -6px 20px rgba(28,28,26,.08)}.mbar a{flex:1;min-height:48px;font-size:15px;padding:0 12px}.mbar a.b1{flex:1.6}/* ===== sitewide polish v2 ===== */
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:104px}
+header{position:sticky !important;top:0;z-index:30 !important;background:rgba(255,255,255,.95) !important;-webkit-backdrop-filter:saturate(1.3) blur(10px);backdrop-filter:saturate(1.3) blur(10px)}
+.nav>a,.nav>.dd>a{padding:6px 0;background:linear-gradient(#B08D4A,#B08D4A) no-repeat 0 100%/0 2px;transition:background-size .25s ease,color .2s}
+.nav>a:hover,.nav>.dd>a:hover,.nav>.dd:focus-within>a{background-size:100% 2px}
+.btn{transition:background-color .18s,color .18s,border-color .18s,transform .18s,box-shadow .18s}
+.b1:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(21,114,185,.28)}
+.fs,.sv,.more,.dl,.rel{transition:border-color .2s,box-shadow .3s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.fs:hover,.sv:hover,.more:hover,.dl:hover,.rel:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(28,28,26,.10)}
+.fs img,.sv img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.fs:hover img,.sv:hover img{transform:scale(1.035)}
+.go{transition:letter-spacing .25s}.fs:hover .go,.sv:hover .go{letter-spacing:.01em}
+.secno .n{position:relative;padding-right:14px}.secno .n::after{content:"";position:absolute;right:0;top:50%;width:6px;height:1px;background:currentColor;opacity:.7}
+.foot{border-top:3px solid #B08D4A !important}
+.foot a{color:#B9B4A9;text-decoration:none;font-size:15px;line-height:2;transition:color .2s}.foot a:hover{color:#fff}
+.foot .lbl{color:#C9A45C}.foot .m{color:#B9B4A9}
+.g5f{grid-template-columns:repeat(5,minmax(0,1fr)) !important}
+@media (max-width:1100px){.g5f{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.g5f>:first-child{grid-column:1/-1}}
+@media (max-width:560px){.g5f{grid-template-columns:1fr !important}.g5f>:first-child{grid-column:auto}}
+@keyframes dvrise{from{opacity:.12;transform:translateY(26px)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){main>section:not(:first-child)>.c{animation:dvrise linear both;animation-timeline:view();animation-range:entry 0% entry 28%}}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}}</style>
+</head>
+<body>
+<div>
+<a class="skip" href="#main">Skip to content</a>
+<header style="background:#fff;border-bottom:1px solid #DAD5CB;position:relative;z-index:10">
+<div class="c" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;min-height:84px;padding-top:12px;padding-bottom:12px">
+<a href="index.html" aria-label="Deverni home"><img src="images/logo-colour.png" alt="Deverni — Ready when you are" style="height:56px;width:auto;max-width:70vw;display:block"></a>
+<nav class="nav" aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:28px">
+<div class="dd"><a href="index.html#services" aria-haspopup="true">Services ▾</a><div class="ddm"><div class="ddm-in">
+<a class="core" href="hydro.html"><strong>Hydro Excavation</strong><span>Four hydro excavation units</span></a>
+<a class="core" href="cctv.html"><strong>CCTV Pipe Inspections</strong><span>Dedicated CCTV inspection van</span></a></div></div></div>
+<a href="how-we-work.html">How we work</a><a href="safety.html">Safety</a><a href="about.html" aria-current="page" style="color:#7D5F27">About</a><a href="quote.html">Contact</a>
+</nav>
+<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+<a href="tel:+64273255995" style="font-weight:600;color:#1C1C1A;text-decoration:none">027 325 5995</a>
+<a class="btn b1" href="quote.html">Request a quote</a>
+<details class="mnav"><summary aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>Menu</summary><div class="mnav-p"><p class="lbl">Services</p><a href="hydro.html">Hydro Excavation</a><a href="cctv.html">CCTV Pipe Inspections</a><p class="lbl">Company</p><a href="how-we-work.html">How we work</a><a href="safety.html">Safety</a><a href="about.html">About</a><a href="quote.html">Contact</a><a class="btn b1 mbtn" href="quote.html">Request a quote</a><a class="btn b2 mbtn" href="tel:+64273255995">Call 027 325 5995</a></div></details>
+</div>
+</div>
+</header>
+
+<main id="main">
+<section style="padding:72px 0 88px">
+<div class="c" style="display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 460px;min-width:0">
+<p class="lbl">About Deverni · Kiwi owned and operated</p>
+<h1 class="h" style="font-size:clamp(46px,6vw,78px);line-height:1;margin-top:22px">Built on reliability, driven by precision.</h1>
+<span class="rule" style="margin-top:28px"></span>
+<p class="lead m" style="margin:24px 0 0;max-width:580px">Deverni Ltd is a New Zealand civil services company based in Auckland, delivering safe, efficient and practical solutions across a range of civil projects. We work as a single accountable team from first site visit to final disposal, which keeps programmes short and responsibility clear.</p>
+<p class="m" style="font-size:17px;line-height:1.65;margin:16px 0 0;max-width:580px">With a strong focus on service clearing, hydro excavation and drainage inspections, we are known for our reliability, responsive service and high standards of safety and compliance.</p>
+</div>
+<figure style="flex:0.8 1 380px;min-width:0;max-width:520px"><img src="images/475f579f59.jpg" alt="Deverni Scania hydro excavation truck working at night in a car park, boom lit overhead, operator in hi-vis and hard hat at an open chamber inside a coned and barriered work area" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;display:block"><figcaption>After-hours works in a car park: lit, coned and barriered.</figcaption></figure>
+</div>
+</section>
+
+<section style="background:#FAF9F6;border-top:1px solid #DAD5CB;border-bottom:1px solid #DAD5CB">
+<div class="c" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))">
+<div class="stat"><p class="h" style="font-size:52px;color:#7D5F27">15+</p><p class="m" style="margin:6px 0 0;font-size:15px">Years in civil, hydro and drainage works</p></div>
+<div class="stat"><p class="h" style="font-size:52px;color:#7D5F27">4</p><p class="m" style="margin:6px 0 0;font-size:15px">Hydro excavation units</p></div>
+<div class="stat"><p class="h" style="font-size:52px;color:#7D5F27">1</p><p class="m" style="margin:6px 0 0;font-size:15px">Dedicated CCTV inspection van</p></div>
+<div class="stat"><p class="h" style="font-size:52px;color:#7D5F27">24/7</p><p class="m" style="margin:6px 0 0;font-size:15px">Rapid response for urgent and emergency works</p></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="c" style="display:flex;flex-wrap:wrap;gap:64px">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column">
+<p class="lbl">Our values</p>
+<h2 class="h" style="font-size:clamp(38px,4.4vw,56px);line-height:1.05;margin-top:14px">How we conduct ourselves.</h2>
+<p class="m lead" style="margin-top:18px">Accurate, professional, reliable: on every site, on every job.</p>
+<div class="mem-panel">
+<p class="lbl" style="color:#4D4A44">Members and prequalified with</p>
+<div class="mem-logos" style="display:flex;flex-wrap:wrap;align-items:center;gap:22px 28px;margin-top:14px">
+<img src="images/7dcf7d1183.png" alt="Tōtika listed supplier" style="height:40px;width:auto">
+<img src="images/7cd4a8afc8.png" alt="Site Safe member" style="height:48px;width:auto">
+<img src="images/61e3ac0abb.png" alt="CHASNZ, Construction Health and Safety NZ" style="height:36px;width:auto">
+</div>
+</div>
+</div>
+<div style="flex:1.6 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 40px">
+<div class="val"><p class="h" style="font-size:28px">Safety</p><p class="m" style="margin:6px 0 0">Nobody is asked to take a shortcut.</p></div>
+<div class="val"><p class="h" style="font-size:28px">Transparency</p><p class="m" style="margin:6px 0 0">Clear pricing, clear reporting, no surprises.</p></div>
+<div class="val"><p class="h" style="font-size:28px">Professionalism</p><p class="m" style="margin:6px 0 0">Presentable crews, tidy sites, kept commitments.</p></div>
+<div class="val"><p class="h" style="font-size:28px">Innovation</p><p class="m" style="margin:6px 0 0">Modern plant and methods, properly maintained.</p></div>
+<div class="val" style="border-bottom:1px solid #DAD5CB"><p class="h" style="font-size:28px">Accuracy</p><p class="m" style="margin:6px 0 0">Assets verified before a blade goes in the ground.</p></div>
+<div class="val" style="border-bottom:1px solid #DAD5CB"><p class="h" style="font-size:28px">Collaboration</p><p class="m" style="margin:6px 0 0">We work to the main contractor's programme.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dark">
+<div class="c" style="padding-top:88px"><figure style="margin:0"><img src="images/ac9c42f41b.jpg" alt="Deverni CCTV Drain Inspections van with rear doors open, crawler at the manhole and the work area coned off" style="width:100%;height:auto;aspect-ratio:4/3;border-radius:4px;display:block"><figcaption style="color:#B9B4A9">CCTV van on site, work area coned off before the inspection starts.</figcaption></figure></div>
+<div class="c" style="padding-top:64px;padding-bottom:96px">
+<p class="lbl">Why Deverni</p>
+<h2 class="h" style="font-size:clamp(38px,4.4vw,56px);line-height:1.05;margin-top:14px;max-width:760px">Six reasons clients call us back.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin-top:40px">
+<div class="wy"><p class="lbl">01</p><p class="h" style="font-size:28px;margin-top:10px">Kiwi owned &amp; operated</p><p class="m" style="margin:8px 0 0;line-height:1.6">A New Zealand business with an Auckland-based team who know local ground conditions, council requirements and the people who sign the work off.</p></div>
+<div class="wy"><p class="lbl">02</p><p class="h" style="font-size:28px;margin-top:10px">Safety focused</p><p class="m" style="margin:8px 0 0;line-height:1.6">Health and safety procedures built into every service, with documentation that stands up to client audit.</p></div>
+<div class="wy"><p class="lbl">03</p><p class="h" style="font-size:28px;margin-top:10px">Modern equipment</p><p class="m" style="margin:8px 0 0;line-height:1.6">Late-model hydro excavation trucks, crawler and push-rod CCTV systems and support vehicles, serviced on schedule.</p></div>
+<div class="wy"><p class="lbl">04</p><p class="h" style="font-size:28px;margin-top:10px">Responsive, 24/7</p><p class="m" style="margin:8px 0 0;line-height:1.6">Rapid response for time-critical and emergency works at any hour, including weekends and public holidays.</p></div>
+<div class="wy"><p class="lbl">05</p><p class="h" style="font-size:28px;margin-top:10px">One accountable team</p><p class="m" style="margin:8px 0 0;line-height:1.6">Investigation, excavation and disposal from one supplier: fewer handovers, one point of contact, one invoice.</p></div>
+<div class="wy"><p class="lbl">06</p><p class="h" style="font-size:28px;margin-top:10px">Reporting you can file</p><p class="m" style="margin:8px 0 0;line-height:1.6">HD footage, condition grading, photographs and dockets, issued in a form that goes straight into the asset record.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="c" style="display:flex;flex-wrap:wrap;gap:56px">
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column">
+<p class="lbl">The team</p>
+<h2 class="h" style="font-size:clamp(38px,4.4vw,56px);line-height:1.05;margin-top:14px">Who you will deal with.</h2>
+<p class="m lead" style="margin-top:18px">One point of contact from quote to hand back, and findings discussed on site before the crew leaves.</p>
+<div style="margin-top:auto;padding-top:28px"><div style="border-top:2px solid #1C1C1A">
+<div class="li" style="display:grid;grid-template-columns:120px 1fr;gap:16px"><span class="lbl" style="color:#4D4A44;line-height:1.7">Email</span><a href="mailto:operations@deverni.co.nz">operations@deverni.co.nz</a></div>
+<div class="li" style="display:grid;grid-template-columns:120px 1fr;gap:16px"><span class="lbl" style="color:#4D4A44;line-height:1.7">Office</span><span>Level 2, 31C Cheshire Street, Parnell, Auckland 1052</span></div>
+<div class="li" style="display:grid;grid-template-columns:120px 1fr;gap:16px"><span class="lbl" style="color:#4D4A44;line-height:1.7">Coverage</span><span>Auckland and the upper North Island</span></div>
+<div class="li" style="display:grid;grid-template-columns:120px 1fr;gap:16px;border-bottom:1px solid #DAD5CB"><span class="lbl" style="color:#4D4A44;line-height:1.7">Hours</span><span>Mon–Fri 6.30am–5pm · 24/7 call-out for urgent works</span></div>
+</div></div>
+</div>
+<div style="flex:1 1 460px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px">
+<div class="person"><img src="images/c1567812b5.jpg" alt="James Ironside" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block"><div style="padding:18px 20px"><p class="h" style="font-size:26px">James Ironside</p><p class="m" style="margin:2px 0 10px;font-size:14px">Operations Manager</p><a href="tel:+64273255995" style="color:#1C1C1A;font-weight:600;text-decoration:none;font-size:15px">027 325 5995</a><br><a href="mailto:operations@deverni.co.nz" style="font-size:15px">operations@deverni.co.nz</a></div></div>
+<div class="person"><img src="images/80574decec.jpg" alt="Fraser Derraugh on site in PPE" style="width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;display:block"><div style="padding:18px 20px"><p class="h" style="font-size:26px">Fraser Derraugh</p><p class="m" style="margin:2px 0 10px;font-size:14px">CCTV Operator</p><a href="tel:+64273255979" style="color:#1C1C1A;font-weight:600;text-decoration:none;font-size:15px">027 325 5979</a><br><a href="mailto:cctv@deverni.co.nz" style="font-size:15px">cctv@deverni.co.nz</a></div></div>
+</div>
+</div>
+</section>
+
+<section class="dark" style="padding:96px 0">
+<div class="c" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:1 1 560px;min-width:0"><span class="rule"></span><p class="h" style="font-size:clamp(40px,5vw,64px);line-height:1.04;margin-top:26px">Ready when you are.</p><p class="m" style="font-size:17px;line-height:1.6;margin-top:14px;max-width:560px">Send us the site address and scope. We'll confirm availability, pricing and a start date, usually the same day.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn b1" href="quote.html">Request a quote</a><a class="btn b3" href="tel:+64273255995">Call 027 325 5995</a></div>
+</div>
+</section>
+</main>
+
+<footer class="foot dark" style="padding:64px 0 32px">
+<div class="c">
+<div class="g5f" style="display:grid;gap:32px">
+<div><img src="images/d5a1f4727b.png" alt="Deverni — Ready when you are" style="height:52px;width:auto;max-width:100%;display:block"><p class="m" style="font-size:15px;line-height:1.6;margin-top:16px">Civil, hydro and CCTV drainage across Auckland and the upper North Island. Kiwi owned and operated.</p></div>
+<div><p class="lbl" style="margin-bottom:10px">Services</p><a href="hydro.html">Hydro Excavation</a><br><a href="cctv.html">CCTV Pipe Inspections</a><br><a href="index.html#services">Service Clearing</a><br><a href="index.html#services">Enabling Works</a><br><a href="index.html#services">Waste Disposal</a><br><a href="index.html#services">Project Management</a></div>
+<div><p class="lbl" style="margin-bottom:10px">Company</p><a href="about.html">About</a><br><a href="how-we-work.html">How we work</a><br><a href="safety.html">Health &amp; safety</a><br><a href="quote.html">Contact</a></div>
+<div><p class="lbl" style="margin-bottom:10px">Resources</p><a href="files/Deverni-Company-Profile-2026.pdf" download target="_blank">Company profile (PDF)</a><br><a href="files/Deverni-CCTV-Capability-Statement-2026.pdf" download target="_blank">CCTV capability statement (PDF)</a><br><a href="mailto:operations@deverni.co.nz?subject=Prequalification%20documents">Prequalification documents</a></div>
+<div><p class="lbl" style="margin-bottom:10px">Contact</p><a href="tel:+64273255995">027 325 5995</a><br><a href="mailto:operations@deverni.co.nz">operations@deverni.co.nz</a><br><span class="m" style="font-size:15px;line-height:1.6;display:block;margin:6px 0">Level 2, 31C Cheshire Street<br>Parnell, Auckland 1052</span><a href="https://www.linkedin.com/company/deverni" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div style="border-top:1px solid #3C3B35;margin-top:44px;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px" class="m">
+<span class="lbl" style="font-size:11px;color:#B9B4A9">Deverni Limited · Civil, Hydro &amp; CCTV Drainage · Auckland · Kiwi owned and operated</span><span>© 2026 Deverni Ltd</span>
+</div>
+</div>
+</footer>
+</div>
+<nav class="mbar" aria-label="Quick contact"><a class="btn b2" href="tel:+64273255995">Call 24/7</a><a class="btn b1" href="quote.html">Request a quote</a></nav>
+</body>
+</html>
